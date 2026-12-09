@@ -14,11 +14,6 @@ if (PHP_SAPI !== 'cli' && PHP_SAPI !== 'phpdbg' && !defined('BILLCRAFT_INTERNAL'
  *
  * Configure the password (and optional URI/database/CA path) via environment
  * variables OR directly in the array below:
- *   - BILLCRAFT_ACCOUNT_DB_URI   e.g. mysql://avnadmin:YOUR_PASSWORD@mysql-34c63f14-duck-ff39.c.aivencloud.com:22291/defaultdb?ssl-mode=REQUIRED
- *   - BILLCRAFT_ACCOUNT_DB_PASS  your Aiven MySQL password
- *   - BILLCRAFT_ACCOUNT_DB_NAME  defaults to 'defaultdb'
- *   - BILLCRAFT_ACCOUNT_DB_CA    defaults to __DIR__ . '/ca.pem'
- *
  * ============================================================================
  * [हिंदी गाइड] केवल इसी फाइल (account_db_config.php) को बदलकर कोई भी MySQL जोड़ें:
  * ============================================================================
