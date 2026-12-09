@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteRule ^$ index.html [L]
+RewriteRule ^\.well-known/acme-challenge/ - [L]
+RewriteRule ^\. - [F]
+RewriteRule ^.*/\. - [F]
+RewriteRule ^(?:vendor|node_modules)(?:/|$) - [F]
+RewriteRule ^.*/(?:vendor|node_modules)(?:/|$) - [F]
+RewriteRule ^(?:composer\.(?:json|lock)|phpunit\.xml(?:\.dist)?)$ - [F]
+RewriteRule \.(?:pem|key|crt|csr|pfx|p12|sql|sqlite|sqlite3|db|env|example|md|lock|yml|yaml|jsx|log|bak|old|orig|save|swp|swo|tmp|dist|sh|ini|phps|phtml|inc|phar)$ - [F]
