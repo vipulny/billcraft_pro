@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Developer — BillCraft Pro</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      min-height: 100vh;
+      background: #f1f3f5;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    #custom-contact-page {
+      --bg-main: #f8fafc;
+      --glass-bg: rgba(255, 255, 255, 0.85);
+      --glass-border: rgba(15, 23, 42, 0.09);
+      --text-main: #1f4b5c;
+      --text-muted: #5e6873;
+      --accent-1: #0f766e;
+      --accent-2: #0369a1;
+      --premium-gradient: linear-gradient(180deg, #169c90 0%, #0f766e 56%, #0c5d57 100%);
+      --success-color: #10b981;
+
+      position: relative;
+      background-color: var(--bg-main);
+      padding: 48px 0;
+      overflow: hidden;
+      border-radius: 20px;
+      max-width: 1120px;
+      margin: 0 auto;
+      border: 1px solid #dfe3e8;
+      box-shadow: 0 20px 48px -12px rgba(24, 78, 92, 0.14);
+    }
+
+    #custom-contact-page * { box-sizing: border-box; }
+
+    #custom-contact-page .ambient-light { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; border-radius: 20px; }
+    #custom-contact-page .blob { position: absolute; border-radius: 50%; filter: blur(140px); opacity: 0.14; animation: moveBlobs 25s infinite alternate ease-in-out; }
+    #custom-contact-page .blob-1 { top: -10%; left: -5%; width: 520px; height: 520px; background: var(--accent-1); }
+    #custom-contact-page .blob-2 { bottom: -15%; right: -5%; width: 600px; height: 600px; background: var(--accent-2); animation-delay: -5s; }
+
+    @keyframes moveBlobs {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(80px, 40px) scale(1.1); }
+      100% { transform: translate(-40px, 80px) scale(0.9); }
+    }
+
+    #custom-contact-page .grid-pattern {
+      position: absolute; inset: 0;
+      background-image: linear-gradient(rgba(0,0,0,0.02) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,0.02) 1px, transparent 1px);
+      background-size: 40px 40px; z-index: 0;
+      mask-image: radial-gradient(circle at center, black 30%, transparent 90%);
+      -webkit-mask-image: radial-gradient(circle at center, black 30%, transparent 90%);
+    }
+
+    #custom-contact-page .contact-container { width: 92%; max-width: 640px; margin: 0 auto; position: relative; z-index: 10; }
+
+    #custom-contact-page .contact-card {
+      position: relative;
+      background: var(--glass-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      padding: 40px 38px;
+      box-shadow: 0 15px 35px rgba(24, 78, 92, 0.06);
+      animation: formFadeInUp 0.5s ease-out;
+    }
+
+    #custom-contact-page .top-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 9px;
+      background: #ffffff;
+      border: 1px solid #c5ccd4;
+      color: var(--text-main);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+    #custom-contact-page .top-back:hover { background: #f1f5f9; }
+
+    #custom-contact-page .contact-header { text-align: center; margin-bottom: 28px; }
+    #custom-contact-page .contact-header h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      color: var(--text-main);
+    }
+    #custom-contact-page .contact-header p { color: var(--text-muted); font-size: 1rem; font-weight: 500; margin: 0; }
+
+    #custom-contact-page .error-box {
+      display: none;
+      padding: 11px 14px;
+      border-radius: 12px;
+      background: #fbf1f1;
+      border: 1px solid #e5baba;
+      color: #b91c1c;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 18px;
+    }
+
+    #custom-contact-page .form-group { margin-bottom: 18px; text-align: left; }
+    #custom-contact-page .form-label { display: block; margin-bottom: 7px; color: var(--text-main); font-weight: 700; font-size: 0.9rem; }
+    #custom-contact-page .form-input, #custom-contact-page .form-textarea {
+      width: 100%; background: #ffffff; border: 1px solid #c5ccd4; border-radius: 12px;
+      padding: 13px 15px; color: var(--text-main); font-family: inherit; font-size: 0.96rem; outline: none;
+      transition: all 0.2s ease;
+    }
+    #custom-contact-page .form-textarea { min-height: 140px; resize: vertical; }
+    #custom-contact-page .form-input:focus, #custom-contact-page .form-textarea:focus {
+      border-color: var(--accent-1);
+      box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+    }
+
+    #custom-contact-page .submit-btn {
+      width: 100%; background: var(--premium-gradient); color: #ffffff; border: 1px solid #0c5d57;
+      padding: 15px; border-radius: 12px; font-family: inherit; font-weight: 800; font-size: 1.02rem;
+      cursor: pointer; transition: all 0.2s ease;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,0.28), 0 6px 16px rgba(15, 118, 110, 0.26);
+      margin-top: 6px;
+    }
+    #custom-contact-page .submit-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 118, 110, 0.34); }
+    #custom-contact-page .submit-btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+    #custom-contact-page .popup-overlay {
+      position: absolute; inset: 0; background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      display: none; justify-content: center; align-items: center;
+      border-radius: 24px; z-index: 100; animation: fadeIn 0.3s ease;
+    }
+    #custom-contact-page .popup-content { text-align: center; padding: 20px; animation: popIn 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+    #custom-contact-page .popup-icon {
+      width: 74px; height: 74px; background: #d1fae5; color: var(--success-color);
+      border-radius: 50%; display: flex; justify-content: center; align-items: center;
+      font-size: 36px; margin: 0 auto 18px; box-shadow: 0 10px 25px rgba(16, 185, 129, 0.2);
+    }
+    #custom-contact-page .popup-title { font-size: 1.65rem; font-weight: 800; color: var(--text-main); margin: 0 0 8px; }
+    #custom-contact-page .popup-text { color: var(--text-muted); font-size: 1rem; margin: 0; }
+
+    @keyframes formFadeInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes popIn { 0% { opacity: 0; transform: scale(0.85); } 100% { opacity: 1; transform: scale(1); } }
+
+    @media (max-width: 768px) {
+      body { padding: 10px; }
+      #custom-contact-page { padding: 24px 0; }
+      #custom-contact-page .contact-card { padding: 26px 18px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="custom-contact-page">
+    <div class="ambient-light">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+    <div class="grid-pattern"></div>
+
+    <div class="contact-container">
+      <div class="contact-card">
+        <a href="../index.html" class="top-back">← Back to BillCraft Pro</a>
+
+        <div id="successPopup" class="popup-overlay">
+          <div class="popup-content">
+            <div class="popup-icon">✓</div>
+            <h3 class="popup-title">Message received</h3>
+            <p class="popup-text">Thank you for reaching out.<br>Redirecting to Home Page...</p>
+          </div>
+        </div>
+
+        <div class="contact-header">
+          <h2>Contact Developer</h2>
+          <p>Have a question, feedback, or support request? We'd love to hear from you.</p>
+        </div>
+
+        <div id="contactErrorBox" class="error-box" role="alert"></div>
+
+        <form id="ajaxContactForm">
+          <input type="hidden" name="_honey" style="display:none">
+
+          <div class="form-group">
+            <label class="form-label" for="contactName">Full Name</label>
+            <input id="contactName" type="text" name="name" class="form-input" maxlength="120" placeholder="Enter your name" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactEmail">Email Address</label>
+            <input id="contactEmail" type="email" name="email" class="form-input" maxlength="254" placeholder="Enter your email" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactSubject">Subject</label>
+            <input id="contactSubject" type="text" name="_subject" class="form-input" maxlength="200" placeholder="What is this about?" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" class="form-textarea" maxlength="5000" placeholder="Type your message here..." required></textarea>
+          </div>
+          <button type="submit" id="submitBtn" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('ajaxContactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const form = e.target;
+      const btn = document.getElementById('submitBtn');
+      const popup = document.getElementById('successPopup');
+      const errBox = document.getElementById('contactErrorBox');
+
+      errBox.style.display = 'none';
+      errBox.textContent = '';
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      const formData = new FormData(form);
+
+      fetch('contact.php', {
+        method: 'POST',
+        body: formData,
+        headers: {
+          'Accept': 'application/json'
+        }
+      })
+        .then(async response => {
+          const data = await response.json().catch(() => ({}));
+          if (response.ok && (data.success || data.ok)) {
+            popup.style.display = 'flex';
+            setTimeout(() => {
+              window.location.href = '../index.html';
+            }, 3000);
+          } else {
+            errBox.textContent = data.error || 'Something went wrong. Please try again.';
+            errBox.style.display = 'block';
+            btn.textContent = 'Send Message';
+            btn.disabled = false;
+          }
+        })
+        .catch(() => {
+          errBox.textContent = 'Error sending message! Check your connection.';
+          errBox.style.display = 'block';
+          btn.textContent = 'Send Message';
+          btn.disabled = false;
+        });
+    });
+  </script>
+</body>
+
+</html>
