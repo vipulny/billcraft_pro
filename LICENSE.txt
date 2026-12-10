@@ -1,0 +1,147 @@
+================================================================================
+BILLCRAFT PRO — PROPRIETARY SOFTWARE & PERSONAL-DEVICE-ONLY LICENSE
+================================================================================
+
+Copyright (c) 2026 BillCraft Pro. All Rights Reserved.
+
+================================================================================
+QUICK LICENSE SUMMARY (READ THIS FIRST)
+================================================================================
+  [ALLOWED]   - Private installation and direct use on YOUR OWN personal
+                computer, mobile/tablet, or private personal server only.
+
+  [FORBIDDEN] - NO PUBLISHING: Do NOT upload, mirror, host publicly, share, or
+                release this code on GitHub, GitLab, websites, or anywhere else.
+              - NO SELLING: Do NOT sell, resell, rent, lease, sublicense, or
+                monetize this software, its source code, or hosted access.
+              - NO REDISTRIBUTION: Do NOT share copies or modified/derivative
+                versions with any other person, company, or third party.
+              - NO NOTICE REMOVAL: Do NOT remove copyright notices or this file.
+================================================================================
+
+NOTICE:
+This Software is proprietary intellectual property protected by copyright law and
+international treaties. It is NOT open-source software and is NOT governed by the
+Apache License, MIT License, GPL, or any public redistribution license.
+
+--------------------------------------------------------------------------------
+TERMS AND CONDITIONS OF USE
+--------------------------------------------------------------------------------
+
+1. Ownership and Copyright
+   All right, title, ownership, and copyright in and to this Software —
+   including all PHP, JavaScript, HTML, CSS, SQL schemas, UI designs, icons,
+   logos, configuration templates, and documentation (collectively, the
+   "Software" or "Work") — belong solely and exclusively to the Copyright Owner
+   (BillCraft Pro).
+
+2. Definitions
+   - "Copyright Owner" / "Licensor" means BillCraft Pro and its authorized
+     rights holder(s).
+   - "You" / "Licensee" means the single individual who received authorized
+     access to run this Software for personal or internal single-owner use.
+   - "Authorized Device" means a personal computer, workstation, or private
+     server owned or directly controlled by You for Your own use.
+   - "Derivative Work" means any modified, adapted, translated, refactored,
+     rebranded, or extended version based in whole or in part on the Software.
+
+3. Limited Grant of Personal-Device License
+   Subject strictly to Your continuous compliance with every term of this
+   License, the Copyright Owner grants You a limited, non-exclusive,
+   non-transferable, non-sublicensable, revocable license solely to install,
+   run, and use the Software privately on Your own Authorized Device for Your own
+   direct personal or internal business bookkeeping use. No title or ownership
+   of any intellectual property right is transferred to You.
+
+4. Strict Prohibitions (What You Cannot Do)
+   Unless You hold a separate, signed written commercial agreement issued
+   directly by the Copyright Owner, You are STRICTLY PROHIBITED from doing any
+   of the following in whole or in part:
+
+   (a) NO PUBLISHING OR PUBLIC RELEASE:
+       You may NOT publish, upload, push, fork publicly, mirror, post, or make
+       available the Software or any portion of the Source Code on GitHub,
+       GitLab, Bitbucket, Codeberg, Gitea, forums, blogs, torrents, cloud
+       drives, package registries (npm, Packagist, etc.), or any public or
+       shared repository.
+
+   (b) NO SELLING OR COMMERCIAL EXPLOITATION:
+       You may NOT sell, resell, rent, lease, lend, auction, sublicense,
+       rebrand, bundle inside commercial products, or charge any fee for this
+       Software, its installer, source code, or modified copies.
+
+   (c) NO HOSTED SERVICE / SAAS FOR OTHERS:
+       You may NOT deploy this Software as a multi-tenant public service, paid
+       or free SaaS platform, or client-resale hosting service where third
+       parties buy or receive software accounts as a service.
+
+   (d) NO SHARING OR REDISTRIBUTION:
+       You may NOT share, send, distribute, transfer, or give copies of the
+       Software (in original or modified form) to any third party, client,
+       organization, or marketplace.
+
+   (e) NO REDISTRIBUTION OF DERIVATIVE WORKS:
+       Any bug fix or local configuration tweak You make for Your own private
+       device remains strictly confined to Your Authorized Device and may NOT be
+       published, shared, distributed, or sold.
+
+5. Preservation of Copyright & Legal Notices
+   You must retain all copyright notices (`Copyright (c) 2026 BillCraft Pro. All
+   Rights Reserved.`), proprietary headers, and this `LICENSE.txt` file intact
+   across all copies of the Software on Your Authorized Device. Stripping,
+   hiding, or altering ownership or copyright notices is a material breach.
+
+6. Trademarks & Brand Assets
+   "BillCraft", "BillCraft Pro", and the `bill/logo.png` artwork and branding
+   are proprietary marks of the Copyright Owner. Nothing in this License grants
+   You permission to use these marks in any external product, promotion, domain,
+   or publication.
+
+7. Third-Party Components
+   Standalone third-party helper libraries bundled in specific subfiles under
+   `bill/` (specifically `bill/QR-CODE-LICENSE.txt`,
+   `bill/barcode/ZXING-BROWSER-LICENSE.txt`, and
+   `bill/barcode/ZXING-LIBRARY-LICENSE.txt`) remain governed solely by their
+   respective original licenses and notices. Inclusion of those libraries does
+   NOT grant any open-source rights to BillCraft Pro's own application code,
+   design, backend, or assets.
+
+8. Automatic Termination
+   This License is effective until terminated. Any failure by You to comply
+   with Section 3, 4, 5, or 6 immediately and automatically terminates all
+   rights granted to You without notice. Upon termination, You must immediately
+   stop using the Software and permanently destroy all copies in Your possession
+   or control.
+
+9. Disclaimer of Warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS
+   FOR A PARTICULAR PURPOSE, ACCURACY, STATUTORY COMPLIANCE, OR NON-INFRINGEMENT.
+   YOU ASSUME ALL RISKS REGARDING DATA BACKUP, GST/TAX COMPLIANCE, AND USAGE ON
+   YOUR DEVICE.
+
+10. Limitation of Liability
+    TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+    COPYRIGHT OWNER OR AUTHORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+    SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, LOSS
+    OF PROFITS, BUSINESS INTERRUPTION, OR TAX/ACCOUNTING PENALTIES) ARISING OUT
+    OF OR IN CONNECTION WITH THE USE OR INABILITY TO USE THIS SOFTWARE.
+
+11. Legal Remedies
+    Unauthorized publishing, distribution, copying, or commercial sale of this
+    Software causes irreparable harm to the Copyright Owner, who reserves the
+    right to issue takedown notices (including DMCA / platform abuse notices),
+    seek immediate injunctive relief, and pursue statutory and monetary damages
+    under applicable copyright and intellectual property laws.
+
+--------------------------------------------------------------------------------
+[संक्षिप्त हिंदी सारांश / Hindi Summary]
+--------------------------------------------------------------------------------
+- कॉपीराइट: Copyright (c) 2026 BillCraft Pro. All Rights Reserved.
+- अनुमति: आप इस सॉफ्टवेयर को केवल अपने खुद के निजी डिवाइस / प्राइवेट सर्वर पर
+  स्वयं के उपयोग के लिए चला सकते हैं।
+- सख्त मनाही: कोई भी व्यक्ति इस कोड या इसके बदले हुए रूप को कहीं भी Publish
+  (जैसे GitHub, वेबसाइट, फोरम) नहीं कर सकता, किसी को Share/Distribute नहीं कर
+  सकता, और न ही इसे Sell/Resell या किराये (SaaS) पर बेच सकता है।
+- नियम तोड़ने पर उपयोग की अनुमति अपने-आप समाप्त (Terminate) हो जाएगी।
+================================================================================
