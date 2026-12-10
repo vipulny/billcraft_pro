@@ -1,4 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<phpunit bootstrap="vendor/autoload.php" colors="true" cacheDirectory=".phpunit.cache">
-  <testsuites><testsuite name="BillCraft Unit"><file>FifoCostingTest.php</file><file>FinancialYearTest.php</file><file>JournalValidatorTest.php</file></testsuite></testsuites>
-</phpunit>
