@@ -1,0 +1,452 @@
+{"from":"account_create","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_get_security_questions","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_login","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_logout","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_profile_photo_get","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_profile_photo_save","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"account_reset_password","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai_action_commit","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai_action_preview","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai_chat","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai_settings_get","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai_settings_save","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"audit_relational_links","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calculate_invoice","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calculate_tax_workbench","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"captcha_challenge","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"check_invoice_save_status","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_delete","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_list","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_save","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_set_active","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_set_hours","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"client_setup_security","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"close_accounting_month","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"connect","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"connect_database","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"create_database","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"create_fy","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"dashboard_chart_data","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"dashboard_metrics","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_company_module_record","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_customer","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_database","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_invoice","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_product","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_record","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"delete_tds_rule","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"employee_other_deduction","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"export_backup","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"export_balance_sheet","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"export_bank_passbook","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"export_sqlite_backup","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"export_tally_xml","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_asset_register","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_audit_trail","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_bank_passbook","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_below_cost_sales","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_compliance_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_customer_invoices","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_customer_return_lines","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_expense_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_gst_note_invoice","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_gst_note_invoice_lines","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_gst_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_gstr1_export","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_gstr3b_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_loan_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_party_ledger","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_payroll_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_pnl","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_stock_fifo","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_stock_supplier_options","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_stock_valuation","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_supplier_ledger","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tally_aging_analysis","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tally_balance_sheet","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tally_day_book","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tally_ratio_analysis","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tally_trial_balance","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tds_rules","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_tds_summary","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"get_verified_tds_rules","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"human_check","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"human_verify","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"import_backup","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"import_sqlite_backup","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_balance_sheet","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_lock_period","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_post","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_reverse","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_setup","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger_trial_balance","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"load_counts","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"load_page","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"load_record","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"lookup_barcode","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp_batch","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp_call","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp_discover","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp_enter_db","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"next_invoice_number","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"owner_activity_view","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"pay_expense","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_blocked_message","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_cancel_registration","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_forgot_questions","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_login","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_logout","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_register","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_reset_password","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_save_host_connection","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_status","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"preview_employee_pf","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"preview_gst_note_return","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"preview_payroll","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"preview_supplier_return","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"preview_tds","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"recalculate_totals_chunk","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"restore_connection","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"restore_delta_state","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"resume_remembered_account","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_advanced_compliance","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_app_settings","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_company_module_record","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_contra_entry","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_customer","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_delta","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_employee_pf_payment","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_entry","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_expense","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_fixed_asset","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_invoice","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_journal_entry","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_loan_entry","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_manual_tax_record","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_msme_rule","relation":"guard","to":"owner","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_payment","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_payroll","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_product","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_purchase_entry","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_record","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_stock_movement","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_supplier_repayment","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_tax_payment","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_tds_payment","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"save_tds_rule","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"search_gst_note_invoices","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"search_index_migrate","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"search_suggestions","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"session_init","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"sqlite_import_progress","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_bell_tickets","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_client_create_ticket","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_client_list","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_get_ticket","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_owner_approve","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_owner_list","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_owner_notifications","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"support_send_message","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"switch_previous_period","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"sync_heartbeat","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"system_health","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"tax_calculate","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"tax_rate_add","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"tax_rate_resolve","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"toggle_expense_status","relation":"guard","to":"workspace","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"workspace_events","relation":"guard","to":"handler","source":"api.php static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.report","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.report","relation":"uses","to":"bcReportRead","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"chat.ask","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"chat.ask","relation":"uses","to":"bcChatReply","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.paginate","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.paginate","relation":"uses","to":"loadPaginatedTable","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.record","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.record","relation":"uses","to":"decodeRecord","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.paginate_batch","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.paginate_batch","relation":"uses","to":"db.paginate","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.search","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"db.search","relation":"uses","to":"loadSuggestions","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calc.split_summary","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calc.split_summary","relation":"uses","to":"bcMicroAiSplitSummary","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calc.split_summary","relation":"uses","to":"bcDeltaInitialize","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"queue.status","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"queue.status","relation":"uses","to":"bcDeltaEnsureSchema","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"queue.status","relation":"uses","to":"bcSearchIndexPendingCollections","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"optimize.diagnose","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"optimize.diagnose","relation":"uses","to":"bcMicroAiDiagnoseDatabase","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.profile","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.profile","relation":"uses","to":"bcMicroAiLoadProfile","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.migration_report","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.migration_report","relation":"uses","to":"bcMicroAiApiBlueprint","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"reason.ask","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"reason.ask","relation":"uses","to":"bcMicroAiReasonQuery","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"data.manage","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"data.manage","relation":"uses","to":"bcMicroAiManageData","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.plan","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.plan","relation":"uses","to":"AutonomousPlanner::planGoal","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.reconcile","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.reconcile","relation":"uses","to":"FinancialReconciler::reconcile","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.diagnose_minds","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.diagnose_minds","relation":"uses","to":"SelfDiagnosisEngine::diagnose","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.capabilities","relation":"permission","to":"backend authorization required","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ai.capabilities","relation":"uses","to":"AutonomousTechnicalRegistry::capabilities","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"optimize.auto_heal","relation":"permission","to":"owner","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"optimize.auto_heal","relation":"uses","to":"bcMicroAiAutoHeal","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calc.recalc_micro_slice","relation":"permission","to":"owner","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"calc.recalc_micro_slice","relation":"uses","to":"bcSearchIndexBackfillBatch","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.sample","relation":"permission","to":"owner","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.sample","relation":"uses","to":"bcMicroAiCollectionCounts","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.record","relation":"permission","to":"owner","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.record","relation":"uses","to":"bcMicroAiRecordLearning","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learn.record","relation":"uses","to":"DigitalMind::learn","source":"MindKnowledge","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"pnl","relation":"depends_on","to":"ledger","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"pnl","relation":"depends_on","to":"purchases","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"pnl","relation":"depends_on","to":"expenses","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"gst","relation":"depends_on","to":"invoices","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"gst","relation":"depends_on","to":"purchases","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"gst","relation":"depends_on","to":"taxRules","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"stock","relation":"depends_on","to":"invoices","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"stock","relation":"depends_on","to":"purchases","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"stock","relation":"depends_on","to":"products","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"receivables","relation":"depends_on","to":"invoices","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"receivables","relation":"depends_on","to":"payments","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"payables","relation":"depends_on","to":"purchases","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"payables","relation":"depends_on","to":"payments","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"tds","relation":"depends_on","to":"payments","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"tds","relation":"depends_on","to":"taxRules","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"counts","relation":"depends_on","to":"registers","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"cards","relation":"depends_on","to":"ledger","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"cards","relation":"depends_on","to":"registers","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger","relation":"depends_on","to":"invoices","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"ledger","relation":"depends_on","to":"payments","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"registers","relation":"depends_on","to":"invoices","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"registers","relation":"depends_on","to":"purchases","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"registers","relation":"depends_on","to":"payments","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"registers","relation":"depends_on","to":"expenses","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"registers","relation":"depends_on","to":"products","source":"DigitalMind declarations only","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"AiPreferences.php","relation":"declares","to":"billcraft_ai_preferences","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"LedgerService.php","relation":"declares","to":"bc_chart_of_accounts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"LedgerService.php","relation":"declares","to":"bc_journal_entries","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"LedgerService.php","relation":"declares","to":"bc_journal_lines","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"LedgerService.php","relation":"declares","to":"bc_accounting_period_locks","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"LedgerService.php","relation":"declares","to":"bc_audit_chain","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"SecurityMind.php","relation":"declares","to":"billcraft_security_events","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"SecurityMind.php","relation":"declares","to":"billcraft_security_feedback","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"TaxRateRepository.php","relation":"declares","to":"bc_tax_rates","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_invoice_drafts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_records","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_summary_cache","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_collection_revision","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_numeric_fields_meta","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_audit_trail","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_schema_meta","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_tds_rules","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"bc_accounting_period_locks","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_support_revision","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_login_attempts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_account","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_clients","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_support_tickets","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_support_messages","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_portal_accounts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_portal_sessions","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_portal_rate_limits","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_search_index","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_search_index_state","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_search_index_progress","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_delta_state","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_delta_contributions","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_master_totals","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_below_cost_lines","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_ledger_entries","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_ledger_projection_state","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_report_cache","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"api.php","relation":"declares","to":"billcraft_monthly_closings","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"micro_ai_api.php","relation":"declares","to":"billcraft_micro_ai_memory","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"micro_ai_api.php","relation":"declares","to":"billcraft_micro_ai_events","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal_storage.php","relation":"declares","to":"billcraft_contact_inbox","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"get_gstr1_export","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"save_manual_tax_record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"get_customer_invoices","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"search_gst_note_invoices","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"get_gst_note_invoice","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"get_gst_note_invoice_lines","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-charts.js","relation":"calls","to":"preview_gst_note_return","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"mcp_call","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"calc.split_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"mcp_batch","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"learn.record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"learn.profile","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"learn.sample","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"ai.diagnose_minds","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"db.report","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"db.search","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"chat.ask","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"queue.split_chunks","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"data.manage","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"optimize.diagnose","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"optimize.auto_heal","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"queue.status","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"ai.reconcile","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-micro-ai.js","relation":"calls","to":"reason.ask","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-tax.js","relation":"calls","to":"calculate_tax_workbench","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-tax.js","relation":"calls","to":"export_tally_xml","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-tax.js","relation":"calls","to":"save_contra_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft-tax.js","relation":"calls","to":"save_journal_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"search_index_migrate","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"system_health","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"recalculate_totals_chunk","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"load_page","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"load_record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_delta","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"connect_database","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"create_database","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_database","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"resume_remembered_account","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"captcha_challenge","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"load_counts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"search_suggestions","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"create_fy","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"switch_previous_period","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"dashboard_metrics","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"dashboard_chart_data","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_pnl","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"export_balance_sheet","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_stock_valuation","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_stock_fifo","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_customer_return_lines","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_stock_supplier_options","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"preview_supplier_return","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_customer_invoices","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"search_gst_note_invoices","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_gst_note_invoice","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_gst_note_invoice_lines","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"preview_gst_note_return","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_compliance_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_gstr1_export","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_gst_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_bank_passbook","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"export_bank_passbook","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_supplier_ledger","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tds_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_payroll_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_loan_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_expense_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_asset_register","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_party_ledger","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"calculate_invoice","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_invoice","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"next_invoice_number","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"check_invoice_save_status","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_invoice","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_customer","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_payment","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_tds_payment","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_tax_payment","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_loan_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_supplier_repayment","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"preview_payroll","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"preview_employee_pf","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_employee_pf_payment","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"employee_other_deduction","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tds_rules","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_verified_tds_rules","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_tds_rule","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_tds_rule","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_msme_rule","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_app_settings","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_advanced_compliance","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_manual_tax_record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"calculate_tax_workbench","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_payroll","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_fixed_asset","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_company_module_record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_company_module_record","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_expense","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"pay_expense","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"toggle_expense_status","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_product","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_stock_movement","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_purchase_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_product","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"delete_customer","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"preview_tds","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tally_day_book","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tally_trial_balance","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tally_balance_sheet","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tally_aging_analysis","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_tally_ratio_analysis","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"export_tally_xml","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"audit_relational_links","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_contra_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"save_journal_entry","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"client_list","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"client_save","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"client_delete","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"lookup_barcode","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"account_profile_photo_get","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"account_profile_photo_save","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"owner_activity_view","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"account_get_security_questions","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"account_reset_password","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"client_set_active","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"client_set_hours","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_get_ticket","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_client_list","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_client_create_ticket","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_send_message","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_owner_list","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_owner_approve","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"support_bell_tickets","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"account_logout","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"human_check","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"sqlite_import_progress","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"sync_heartbeat","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"ai_action_preview","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"ai_action_commit","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_gstr3b_summary","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"get_below_cost_sales","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"billcraft.js","relation":"calls","to":"close_accounting_month","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin.php","relation":"declares","to":"billcraft_portal_accounts","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin.php","relation":"declares","to":"billcraft_portal_sessions","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin.php","relation":"declares","to":"billcraft_portal_rate_limits","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin.php","relation":"declares","to":"billcraft_admin_account","source":"static reference","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"privilege_then_export","relation":"affects","to":"data-export","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"settings_then_post","relation":"affects","to":"financial-records","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"denial_then_sensitive","relation":"affects","to":"access-policy","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"guardian_denied","relation":"affects","to":"access-policy","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"neural_denied","relation":"affects","to":"access-policy","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"guardian_challenge","relation":"affects","to":"human-verification","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"payment_review","relation":"affects","to":"financial-records","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"large_response","relation":"affects","to":"data-export","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"model_quarantine","relation":"affects","to":"learning","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"decoy_access","relation":"affects","to":"isolated-decoy","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"automation_challenge","relation":"affects","to":"human-verification","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"login_ip","relation":"affects","to":"portal-authentication","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"login_account","relation":"affects","to":"portal-authentication","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"register_ip","relation":"affects","to":"registration","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"host_probe","relation":"affects","to":"workspace-database","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"forgot_ip","relation":"affects","to":"account-recovery","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"recovery_ip","relation":"affects","to":"account-recovery","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin_login","relation":"affects","to":"admin-authentication","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin_forgot","relation":"affects","to":"admin-recovery","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"attachment_rejected","relation":"affects","to":"file-upload","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"backup_import","relation":"affects","to":"backup-restore","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"backup_export","relation":"affects","to":"data-export","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp_denied","relation":"affects","to":"mcp-tools","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"session_revoked","relation":"affects","to":"session-management","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"financial_delete","relation":"affects","to":"financial-records","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"backup_integrity_failed","relation":"affects","to":"backup-integrity","source":"SecurityMind","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"financial-records","relation":"protects","to":"ledger","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"data-export","relation":"protects","to":"workspace records","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"learning","relation":"protects","to":"model checkpoints","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"file-upload","relation":"protects","to":"attachments","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"session-management","relation":"protects","to":"workspace access","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"mcp-tools","relation":"protects","to":"tool registry","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"backup-integrity","relation":"protects","to":"recovery data","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"access-policy","relation":"protects","to":"authorization","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"portal-authentication","relation":"protects","to":"portal session","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}
+{"from":"admin-authentication","relation":"protects","to":"administrator access","source":"security classification","split":"reference","version":"786bfcb5aeb012cde30455a92804af197888fcb67f4688bd961e47c74a59bb09"}

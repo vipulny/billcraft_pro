@@ -1,0 +1,13 @@
+{
+    "countQueries": 300,
+    "medianQueryMs": 3.2581,
+    "medianLearn15Ms": 2.0432,
+    "trainingShare": 0.04048830779400012,
+    "profileBytes": 48392,
+    "samples": 300,
+    "validation": 51,
+    "promotions": 4,
+    "baselineMaeMs": 1.2090994529764785,
+    "candidateMaeMs": 0.7731083459324759,
+    "decision": "promoted"
+}
