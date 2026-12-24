@@ -1,0 +1,38 @@
+; BillCraft Pro - PHP OPcache & APCu Performance Configuration Template
+; Copy the needed directives into your server's php.ini (or PHP-FPM pool / host PHP settings panel).
+; IMPORTANT: Do NOT put php_value / php_flag directives in .htaccess on Wasmer or PHP-FPM hosts
+; (that triggers HTTP 500 "Htaccess evaluation failed").
+; This .example file is blocked from HTTP download by the root .htaccess rule.
+
+; --- OPcache (compiled PHP bytecode cache) ---
+zend_extension=opcache
+opcache.enable=1
+opcache.enable_cli=0
+opcache.memory_consumption=128
+opcache.interned_strings_buffer=16
+opcache.max_accelerated_files=10000
+; Revalidate timestamps every 30s on production; set validate_timestamps=0 only if your deploy reloads PHP-FPM.
+opcache.validate_timestamps=1
+opcache.revalidate_freq=30
+opcache.save_comments=1
+opcache.fast_shutdown=1
+opcache.jit=0
+
+; --- APCu (in-memory schema/metadata cache used automatically by bcApcuAvailable()) ---
+extension=apcu
+apc.enabled=1
+apc.shm_size=64M
+apc.ttl=3600
+apc.gc_ttl=600
+apc.enable_cli=0
+
+; --- Optional Environment Variables for Persistent MySQL Read/Portal Connections ---
+; Leave unset (default) on shared/low max_connections MySQL hosts so idle PHP workers never exhaust slots.
+; Enable ONLY on dedicated or high-limit MySQL servers:
+;
+; Single workspace database read pool (admin read endpoints only):
+;   BILLCRAFT_READ_POOL_DATABASE=your_database_name
+; Or enable read pooling across authenticated admin workspace databases:
+;   BILLCRAFT_PERSISTENT_READS=1
+; Optional persistent connection for the central portal DB:
+;   BILLCRAFT_PERSISTENT_PORTAL=1

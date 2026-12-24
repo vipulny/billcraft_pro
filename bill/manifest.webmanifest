@@ -1,0 +1,15 @@
+{
+  "id": "../billcraft_pro.html",
+  "name": "BillCraft Pro",
+  "short_name": "BillCraft",
+  "start_url": "../launch",
+  "scope": "../",
+  "display": "standalone",
+  "background_color": "#f2e8d8",
+  "theme_color": "#0f766e",
+  "description": "Offline-capable accounting and invoicing workspace",
+  "orientation": "any",
+  "icons": [
+    { "src": "./logo.png", "sizes": "102x102", "type": "image/png", "purpose": "any" }
+  ]
+}

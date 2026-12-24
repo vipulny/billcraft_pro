@@ -1,0 +1,173 @@
+{
+  "pretrained": true,
+  "modelVersion": "billcraft-micro-ai/4.0",
+  "trainedOn": {
+    "database": "bill/training/billcraft_training_10mb.db",
+    "sizeBytes": 10485760,
+    "sizeMB": 10,
+    "text": "bill/training/chat_5mb.jsonl",
+    "textBytes": 5242880,
+    "totalRecords": 22917,
+    "totalFieldRows": 216314,
+    "textSha256": "dcce6c52674f7db28bcb250a9304521f3e37fae392c569bbb31741fd9081694a"
+  },
+  "textModel": {
+    "train": 35565,
+    "heldOut": 9161,
+    "correct": 9081,
+    "byLanguage": {
+      "hi-Latn": {
+        "correct": 2815,
+        "total": 2847
+      },
+      "en": {
+        "correct": 3013,
+        "total": 3045
+      },
+      "hi": {
+        "correct": 3253,
+        "total": 3269
+      }
+    },
+    "classes": 12
+  },
+  "calibration": {
+    "base": "v3",
+    "samples": 216,
+    "backend": "SQLite read-only",
+    "epochs": 8
+  },
+  "experienceCount": 216,
+  "learningLevel": 3,
+  "learningLabel": "Tuned",
+  "capacityTier": 2,
+  "capacityLabel": "Growth",
+  "concurrencyLimit": 4,
+  "chunkBudgetMs": 350,
+  "prefetchDepth": 1,
+  "maxBatchTasks": 12,
+  "avgMs": 5.8,
+  "brain": {
+    "epochs": 172,
+    "episodesTrained": 648,
+    "learningRate": 0.08,
+    "latencyWeights": [
+      -0.0351,
+      0.02997,
+      0.00894,
+      0.08676
+    ],
+    "pagePolicyWeights": [
+      0.59927,
+      -0.09055,
+      -0.15043,
+      0.13029
+    ],
+    "lastLoss": 0.00039,
+    "intentAccuracyPct": 99.13
+  },
+  "topCollections": [
+    "moves",
+    "invoices",
+    "bankEntries",
+    "payments"
+  ],
+  "collections": {
+    "bankEntries": {
+      "rows": 3379,
+      "emaMs": 3.91,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 25,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "customers": {
+      "rows": 256,
+      "emaMs": 0.372,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 35,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "expenses": {
+      "rows": 1074,
+      "emaMs": 0.975,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 25,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "invoices": {
+      "rows": 4529,
+      "emaMs": 24.941,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 35,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "moves": {
+      "rows": 9572,
+      "emaMs": 15.817,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 25,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "payments": {
+      "rows": 3379,
+      "emaMs": 4.348,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 25,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "products": {
+      "rows": 144,
+      "emaMs": 0.529,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 35,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "purchases": {
+      "rows": 552,
+      "emaMs": 1.203,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 35,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    },
+    "suppliers": {
+      "rows": 32,
+      "emaMs": 0.105,
+      "samples": 24,
+      "accessCount": 0,
+      "optimalPageSize": 35,
+      "prefetchDepth": 1,
+      "prefetchHitRate": 0,
+      "optimalChunkSize": 250
+    }
+  },
+  "learningLog": [
+    {
+      "at": "v4",
+      "note": "216 SQLite page timings. Synthetic held-out intent accuracy 99.13%."
+    }
+  ]
+}

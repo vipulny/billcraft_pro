@@ -1,0 +1,90 @@
+/* Use the existing modal and its close handler as a phone screen. */
+@media screen and (max-width: 960px) {
+  body:has(.form-popup:not(.hidden), dialog[open], #vngp-pay-modal-backdrop,
+           #bcAiPanel:not(.hidden), .portal-modal:not(.hidden), .modal-backdrop.open) {
+    overflow: hidden;
+  }
+  body :is(.form-popup, #vngp-pay-modal-backdrop, #portalModal, #portalCaptchaModal,
+           #adminCaptchaModal, #deleteModal) {
+    inset: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    transform: none !important;
+    backdrop-filter: none !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+    grid-template-columns: minmax(0,1fr);
+  }
+  body :is(.form-popup > .popup-card, #vngp-pay-modal-backdrop > .vngp-card,
+           #portalModal > .portal-card, #portalCaptchaModal > .portal-card,
+           #adminCaptchaModal > .modal-box, #deleteModal > .modal-box,
+           dialog[open], #bcAiPanel) {
+    box-sizing: border-box !important;
+    inset: 0 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    height: 100vh !important;
+    height: 100dvh !important;
+    max-height: none !important;
+    margin: 0 !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    transform: none !important;
+    animation: none !important;
+    overscroll-behavior: contain;
+    scroll-padding-block: 56px 32px;
+  }
+  body :is(.form-popup > .popup-card, #vngp-pay-modal-backdrop > .vngp-card,
+           #portalModal > .portal-card, #portalCaptchaModal > .portal-card,
+           #adminCaptchaModal > .modal-box, #deleteModal > .modal-box, dialog[open]) {
+    overflow: auto !important;
+    padding-bottom: calc(28px + env(safe-area-inset-bottom)) !important;
+    overflow-wrap: anywhere;
+  }
+  body .form-popup > .popup-card:not(.verification-card) {
+    padding: calc(12px + env(safe-area-inset-top)) 16px calc(32px + env(safe-area-inset-bottom)) !important;
+    background: white !important;
+    color: #152e41;
+  }
+  body .form-popup > .popup-card:not(.verification-card) > button.popup-close {
+    position: sticky !important;
+    inset: 0 auto auto 0 !important;
+    width: auto !important;
+    min-width: 84px;
+    height: 44px !important;
+    padding: 0 14px !important;
+    margin: 0 0 14px !important;
+    font-size: 0 !important;
+    background: #e8f4f2 !important;
+    color: #075d56 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    align-self: flex-start;
+    z-index: 10;
+  }
+  .form-popup > .popup-card:not(.verification-card) > button.popup-close::before {
+    content: '‹  Back';
+    font: 600 16px/1.2 system-ui;
+  }
+  .popup-card :is(.bc-modal-header,.bc-modal-footer,.actions),
+  .vngp-card .vngp-head, .bc-scan-dialog .bc-scan-header, dialog form {
+    min-width: 0;
+    flex-wrap: wrap !important;
+  }
+  body #bcAiPanel {
+    z-index: 2700;
+    padding-block: env(safe-area-inset-top) env(safe-area-inset-bottom);
+  }
+  body:has(#bcAiPanel:not(.hidden)) #bcAiLauncher { visibility: hidden }
+  body dialog[open] :is(form, .form, .field, input, select, img, video) {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  body dialog[open] .form { grid-template-columns: minmax(0,1fr) !important }
+  body dialog[open] .form > * { grid-column: 1 / -1 !important }
+  :is(dialog[open], .modal-box, .vngp-card) button { min-height: 42px }
+}

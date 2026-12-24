@@ -1,0 +1,98 @@
+/* Modern, minimal 3-dot loader: dots smoothly bounce up/down and swap positions.
+ * Pure light/teal/aqua/sky palette — zero black used anywhere.
+ */
+.circle-dot-loader {
+  --loader-size: 48px;
+  --dot-size: max(6px, calc(var(--loader-size) * 0.2));
+  --dot-step: max(9px, calc(var(--loader-size) * 0.28));
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  width: calc(var(--dot-step) * 3.1);
+  height: calc(var(--dot-size) * 2.8);
+  border-radius: 999px;
+  background: transparent;
+  pointer-events: none;
+}
+.circle-dot-loader[hidden] { display: none !important; }
+.circle-dot-loader::before { display: none; }
+
+.circle-dot-loader > span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--dot-size);
+  height: var(--dot-size);
+  margin-left: calc(var(--dot-size) * -0.5);
+  margin-top: calc(var(--dot-size) * -0.5);
+  border-radius: 50%;
+  will-change: transform, opacity;
+  animation: bcDotSwap1 1.35s cubic-bezier(.45, .05, .55, .95) infinite;
+}
+.circle-dot-loader > span:nth-child(1) {
+  background: #0f766e;
+  box-shadow: 0 2px 6px rgba(15, 118, 110, 0.28);
+  animation-name: bcDotSwap1;
+}
+.circle-dot-loader > span:nth-child(2) {
+  background: #14b8a6;
+  box-shadow: 0 2px 6px rgba(20, 184, 166, 0.30);
+  animation-name: bcDotSwap2;
+}
+.circle-dot-loader > span:nth-child(3) {
+  background: #0284c7;
+  box-shadow: 0 2px 6px rgba(2, 132, 199, 0.26);
+  animation-name: bcDotSwap3;
+}
+
+.circle-dot-loader.compact {
+  --loader-size: 24px;
+  --dot-size: 6px;
+  --dot-step: 9px;
+}
+
+.bc-load-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: #0f766e;
+}
+
+/* Each dot travels across Left (-1) -> Center (0) -> Right (+1) while bouncing up & down. */
+@keyframes bcDotSwap1 {
+  0%, 100% { transform: translate(calc(var(--dot-step) * -1), 0) scale(0.95); opacity: 0.85; }
+  16%      { transform: translate(calc(var(--dot-step) * -0.5), calc(var(--dot-size) * -0.85)) scale(1.12); opacity: 1; }
+  33%      { transform: translate(0, 0) scale(1); opacity: 0.95; }
+  50%      { transform: translate(calc(var(--dot-step) * 0.5), calc(var(--dot-size) * 0.7)) scale(0.88); opacity: 0.78; }
+  66%      { transform: translate(var(--dot-step), 0) scale(0.95); opacity: 0.88; }
+  83%      { transform: translate(0, calc(var(--dot-size) * -0.75)) scale(1.08); opacity: 1; }
+}
+
+@keyframes bcDotSwap2 {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.95; }
+  16%      { transform: translate(calc(var(--dot-step) * 0.5), calc(var(--dot-size) * 0.7)) scale(0.88); opacity: 0.78; }
+  33%      { transform: translate(var(--dot-step), 0) scale(0.95); opacity: 0.88; }
+  50%      { transform: translate(0, calc(var(--dot-size) * -0.75)) scale(1.08); opacity: 1; }
+  66%      { transform: translate(calc(var(--dot-step) * -1), 0) scale(0.95); opacity: 0.85; }
+  83%      { transform: translate(calc(var(--dot-step) * -0.5), calc(var(--dot-size) * -0.85)) scale(1.12); opacity: 1; }
+}
+
+@keyframes bcDotSwap3 {
+  0%, 100% { transform: translate(var(--dot-step), 0) scale(0.95); opacity: 0.88; }
+  16%      { transform: translate(0, calc(var(--dot-size) * -0.75)) scale(1.08); opacity: 1; }
+  33%      { transform: translate(calc(var(--dot-step) * -1), 0) scale(0.95); opacity: 0.85; }
+  50%      { transform: translate(calc(var(--dot-step) * -0.5), calc(var(--dot-size) * -0.85)) scale(1.12); opacity: 1; }
+  66%      { transform: translate(0, 0) scale(1); opacity: 0.95; }
+  83%      { transform: translate(calc(var(--dot-step) * 0.5), calc(var(--dot-size) * 0.7)) scale(0.88); opacity: 0.78; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .circle-dot-loader > span { animation: none; }
+  .circle-dot-loader > span:nth-child(1) { transform: translate(calc(var(--dot-step) * -1), 0); }
+  .circle-dot-loader > span:nth-child(2) { transform: translate(0, 0); }
+  .circle-dot-loader > span:nth-child(3) { transform: translate(var(--dot-step), 0); }
+}
