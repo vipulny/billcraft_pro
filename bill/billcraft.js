@@ -1936,6 +1936,7 @@ async function loadMysqlDatabase(databaseName = mysqlDatabaseName, requireSignIn
     try {
         mysqlAccountStatusKnown = false;
         mysqlAccountExists = false;
+        wsOwnerTwoFactorEnabled = false;
         databaseAuthenticated = false;
         databaseConnected = false;
         filesReady = false;
@@ -1951,6 +1952,7 @@ async function loadMysqlDatabase(databaseName = mysqlDatabaseName, requireSignIn
         }
         mysqlDatabaseName = result.database || mysqlDatabaseName;
         mysqlAccountExists = result.accountExists;
+        wsOwnerTwoFactorEnabled = Boolean(result.ownerTwoFactorEnabled);
         mysqlAccountFinancialYear = typeof result.financialYear === 'string' ? result.financialYear : '';
         mysqlAccountStatusKnown = true;
         requireDatabaseSignIn = requireSignIn;
@@ -1961,6 +1963,7 @@ async function loadMysqlDatabase(databaseName = mysqlDatabaseName, requireSignIn
     } catch (error) {
         mysqlAccountStatusKnown = false;
         mysqlAccountExists = false;
+        wsOwnerTwoFactorEnabled = false;
         mysqlAccountFinancialYear = '';
         filesReady = false;
         mysqlDatabaseName = '';
@@ -2231,6 +2234,7 @@ async function submitDeleteMysqlDatabase(event) {
         mysqlDatabaseName = '';
         mysqlAccountStatusKnown = false;
         mysqlAccountExists = false;
+        wsOwnerTwoFactorEnabled = false;
         mysqlAccountFinancialYear = '';
         databaseAuthenticated = false;
         databaseConnected = false;
@@ -2414,6 +2418,13 @@ let wsUsersLoading = false;
 let wsUsersLoadedDb = '';
 let wsUsersGeneration = 0;
 let wsUsersFailed = false;
+let wsOwnerTwoFactorEnabled = false;
+
+function syncWsOwnerChangePinVisibility() {
+    const wrap = $('wsOwnerChangePinWrap');
+    if (!wrap) return;
+    wrap.classList.toggle('hidden', !(mysqlAccountExists && wsOwnerTwoFactorEnabled));
+}
 
 function resetWorkspaceDirectory() {
     wsUsersGeneration++;
@@ -2495,11 +2506,15 @@ async function loadWorkspaceUsers() {
         if (!res?.ok || !Array.isArray(res.users)) throw new Error('Invalid workspace directory');
         wsUsersLoadedDb = database;
         wsUsersList = res.users;
+        if (typeof res.ownerTwoFactorEnabled === 'boolean') {
+            wsOwnerTwoFactorEnabled = res.ownerTwoFactorEnabled;
+        }
         if (typeof res.ownerExists === 'boolean') {
             const changed = mysqlAccountExists !== res.ownerExists;
             mysqlAccountExists = res.ownerExists;
             if (changed) updateMysqlAccountPage();
         }
+        syncWsOwnerChangePinVisibility();
         const curKey = $('wsSelectedUserKey')?.value || '';
         if (curKey && !wsUsersList.some(u => u.userKey === curKey)) {
             clearWsUserSelection(true);
@@ -2722,6 +2737,190 @@ function updateMysqlAccountPage() {
     if (submitLabel) submitLabel.textContent = isSetup
         ? 'Create Owner & Enter Workspace'
         : 'Enter Workspace';
+    syncWsOwnerChangePinVisibility();
+}
+
+function openOwnerChangePinModal() {
+    if (!mysqlAccountExists || !wsOwnerTwoFactorEnabled || !mysqlDatabaseName) return;
+    if ($('wsOwnerChangePinDialog')) return;
+
+    const dialog = document.createElement('dialog');
+    dialog.id = 'wsOwnerChangePinDialog';
+    dialog.setAttribute('aria-labelledby', 'wsOwnerResetPinTitle');
+    dialog.style.cssText = 'position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:24px;border:0;color:#173043;background:linear-gradient(160deg,#f0f9f7 0%,#eef4ff 100%);display:flex;align-items:center;justify-content:center;overflow:auto;box-sizing:border-box';
+    dialog.innerHTML = `<form novalidate autocomplete="off" style="width:min(440px,100%);background:#fff;border-radius:20px;padding:28px 24px;box-shadow:0 20px 60px rgba(9,43,82,.16);border:1px solid #dbe7ee;display:grid;gap:14px;box-sizing:border-box">
+      <div style="display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;color:#0f766e">
+        <img src="bill/logo.png" alt="" width="28" height="28" style="border-radius:7px">
+        <span>BillCraft Pro · Owner PIN Reset</span>
+      </div>
+      <h2 id="wsOwnerResetPinTitle" style="font-size:21px;margin:0;color:#0f293a">Verify 2FA</h2>
+      <p id="wsOwnerResetPinDesc" style="font-size:13.5px;margin:0;color:#415b6d;line-height:1.5">Enter the 6-digit code from Google Authenticator or an unused backup recovery code to unlock PIN change.</p>
+      <div id="wsOwnerResetStep1" class="field" style="display:grid;gap:6px">
+        <label for="wsOwnerReset2faCode" style="font-size:13px;font-weight:700;color:#173043">2FA Code or Backup Code</label>
+        <input id="wsOwnerReset2faCode" type="text" maxlength="32" autocomplete="one-time-code"
+          placeholder="6-digit code or backup code"
+          style="display:block;width:100%;box-sizing:border-box;color:#173043;background:#fff;border:1px solid #90a5b5;padding:11px 12px;border-radius:10px;font-size:15px" required>
+      </div>
+      <div id="wsOwnerResetStep2" class="hidden" style="display:grid;gap:12px">
+        <div class="field" style="display:grid;gap:6px">
+          <label for="wsOwnerResetNewPin" style="font-size:13px;font-weight:700;color:#173043">New 6-Digit PIN</label>
+          <div class="bc-input-wrap">
+            <input id="wsOwnerResetNewPin" type="password" maxlength="6" minlength="6" pattern="[0-9]{6}" inputmode="numeric"
+              autocomplete="new-password" placeholder="••••••"
+              data-lpignore="true" data-1p-ignore="true" data-bwignore="true"
+              style="display:block;width:100%;box-sizing:border-box;color:#173043;background:#fff;border:1px solid #90a5b5;padding:11px 64px 11px 12px;border-radius:10px;font-size:15px">
+            <button type="button" class="bc-toggle-pw" onclick="toggleWorkspacePw('wsOwnerResetNewPin', this)" aria-label="Show or hide PIN" aria-pressed="false">Show</button>
+          </div>
+        </div>
+        <div class="field" style="display:grid;gap:6px">
+          <label for="wsOwnerResetConfirmPin" style="font-size:13px;font-weight:700;color:#173043">Confirm New 6-Digit PIN</label>
+          <div class="bc-input-wrap">
+            <input id="wsOwnerResetConfirmPin" type="password" maxlength="6" minlength="6" pattern="[0-9]{6}" inputmode="numeric"
+              autocomplete="new-password" placeholder="••••••"
+              data-lpignore="true" data-1p-ignore="true" data-bwignore="true"
+              style="display:block;width:100%;box-sizing:border-box;color:#173043;background:#fff;border:1px solid #90a5b5;padding:11px 64px 11px 12px;border-radius:10px;font-size:15px">
+            <button type="button" class="bc-toggle-pw" onclick="toggleWorkspacePw('wsOwnerResetConfirmPin', this)" aria-label="Show or hide confirmation PIN" aria-pressed="false">Show</button>
+          </div>
+        </div>
+        <small style="font-size:11.5px;color:#52697a">Use exactly 6 numeric digits (0–9).</small>
+      </div>
+      <div id="wsOwnerResetError" role="alert" style="color:#ad2130;font-size:13px;font-weight:600;min-height:1em"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px">
+        <button id="wsOwnerResetSubmit" class="btn primary" type="submit" style="flex:1">Verify 2FA</button>
+        <button id="wsOwnerResetCancel" class="btn" type="button" style="color:#173043">Cancel</button>
+      </div>
+    </form>`;
+
+    const form = dialog.querySelector('form');
+    const titleEl = dialog.querySelector('#wsOwnerResetPinTitle');
+    const descEl = dialog.querySelector('#wsOwnerResetPinDesc');
+    const step1El = dialog.querySelector('#wsOwnerResetStep1');
+    const step2El = dialog.querySelector('#wsOwnerResetStep2');
+    const codeInput = dialog.querySelector('#wsOwnerReset2faCode');
+    const newPinInput = dialog.querySelector('#wsOwnerResetNewPin');
+    const confirmPinInput = dialog.querySelector('#wsOwnerResetConfirmPin');
+    const errEl = dialog.querySelector('#wsOwnerResetError');
+    const submitBtn = dialog.querySelector('#wsOwnerResetSubmit');
+    const cancelBtn = dialog.querySelector('#wsOwnerResetCancel');
+
+    const sanitizePin = (el) => { el.value = el.value.replace(/[^0-9]/g, '').slice(0, 6); };
+    newPinInput.addEventListener('input', () => sanitizePin(newPinInput));
+    confirmPinInput.addEventListener('input', () => sanitizePin(confirmPinInput));
+
+    let resetToken = '';
+    let step = 1;
+
+    cancelBtn.onclick = () => { if (!submitBtn.disabled) dialog.close(); };
+    dialog.onkeydown = (e) => e.stopPropagation();
+    dialog.oncancel = (e) => { if (submitBtn.disabled) e.preventDefault(); };
+    dialog.onclose = () => dialog.remove();
+
+    form.onsubmit = async (e) => {
+        e.preventDefault();
+        if (submitBtn.disabled) return;
+        errEl.textContent = '';
+
+        if (step === 1) {
+            const factorCode = codeInput.value.trim();
+            if (!factorCode) {
+                errEl.textContent = 'Enter your 6-digit Authenticator code or unused backup code.';
+                codeInput.focus();
+                return;
+            }
+            submitBtn.disabled = cancelBtn.disabled = true;
+            submitBtn.textContent = 'Verifying…';
+            try {
+                const res = await mysqlRequest('owner_reset_pin_2fa', {
+                    database: mysqlDatabaseName,
+                    step: 'verify',
+                    factorCode
+                });
+                if (!res?.ok || !res.resetToken) {
+                    throw new Error(res?.error || 'Could not verify 2FA code.');
+                }
+                resetToken = res.resetToken;
+                step = 2;
+                codeInput.value = '';
+                step1El.classList.add('hidden');
+                step2El.classList.remove('hidden');
+                titleEl.textContent = 'Set New Owner PIN';
+                descEl.textContent = res.usedRecovery
+                    ? 'Backup recovery code verified. Enter a new 6-digit PIN for the Owner account.'
+                    : '2FA verified. Enter a new 6-digit PIN for the Owner account.';
+                submitBtn.textContent = 'Update Owner PIN';
+                newPinInput.focus();
+            } catch (err) {
+                const text = err?.message || 'Could not verify 2FA code.';
+                errEl.textContent = text;
+                if (/Owner 2FA is not enabled/i.test(text)) {
+                    wsOwnerTwoFactorEnabled = false;
+                    syncWsOwnerChangePinVisibility();
+                }
+                submitBtn.textContent = 'Verify 2FA';
+                codeInput.focus();
+            } finally {
+                submitBtn.disabled = cancelBtn.disabled = false;
+            }
+            return;
+        }
+
+        const newPin = newPinInput.value.trim();
+        const confirmPin = confirmPinInput.value.trim();
+        if (!/^\d{6}$/.test(newPin)) {
+            errEl.textContent = 'New PIN must be exactly 6 numeric digits (0–9).';
+            newPinInput.focus();
+            return;
+        }
+        if (newPin !== confirmPin) {
+            errEl.textContent = 'New PIN and confirmation PIN do not match.';
+            confirmPinInput.focus();
+            return;
+        }
+        submitBtn.disabled = cancelBtn.disabled = true;
+        submitBtn.textContent = 'Updating…';
+        try {
+            const res = await mysqlRequest('owner_reset_pin_2fa', {
+                database: mysqlDatabaseName,
+                step: 'commit',
+                resetToken,
+                newPin,
+                confirmPin
+            });
+            if (!res?.ok) throw new Error(res?.error || 'Could not update Owner PIN.');
+            resetToken = '';
+            newPinInput.value = '';
+            confirmPinInput.value = '';
+            dialog.close();
+            clearAccountLockNotice();
+            const pinEl = $('mysqlAccountPin');
+            if (pinEl) pinEl.value = '';
+            msg(res.message || 'Owner PIN updated successfully. Please sign in with your new 6-digit PIN.');
+            if (pinEl) pinEl.focus();
+        } catch (err) {
+            const text = err?.message || 'Could not update Owner PIN.';
+            errEl.textContent = text;
+            if (/expired/i.test(text)) {
+                resetToken = '';
+                step = 1;
+                newPinInput.value = '';
+                confirmPinInput.value = '';
+                step2El.classList.add('hidden');
+                step1El.classList.remove('hidden');
+                titleEl.textContent = 'Verify 2FA';
+                descEl.textContent = 'Enter the 6-digit code from Google Authenticator or an unused backup recovery code to unlock PIN change.';
+                submitBtn.textContent = 'Verify 2FA';
+                codeInput.focus();
+            } else {
+                submitBtn.textContent = 'Update Owner PIN';
+            }
+        } finally {
+            submitBtn.disabled = cancelBtn.disabled = false;
+        }
+    };
+
+    document.body.append(dialog);
+    dialog.showModal();
+    codeInput.focus();
 }
 
 async function tryAutomaticBillCraftLogin() {
@@ -2859,6 +3058,7 @@ async function restoreRememberedBillCraftAccount() {
                 mysqlDatabaseName = quickInfo.database;
                 mysqlAccountStatusKnown = true;
                 mysqlAccountExists = Boolean(quickInfo.accountExists);
+                wsOwnerTwoFactorEnabled = Boolean(quickInfo.ownerTwoFactorEnabled);
                 requireDatabaseSignIn = !quickInfo.authenticated;
                 mysqlAccountFinancialYear = quickInfo.financialYear || `FY ${defaultFYClean()}`;
                 updateFileStatusUI();
@@ -21602,6 +21802,7 @@ function openWorkspace2faManager() {
                 email: window.__ws2faStatus?.email || window.currentAccountEmail || ''
             };
             window.__ws2faStatusAt = Date.now();
+            if (!isClientUser) wsOwnerTwoFactorEnabled = Boolean(enabled);
             if (isClientUser) msg(enabled ? 'Client 2FA enabled! Next login will ask for your 6-digit code.' : 'Client 2FA turned off.');
             else msg(enabled ? 'Owner workspace 2FA enabled! Next workspace login will ask for your 6-digit code.' : 'Owner workspace 2FA turned off.');
             render();

@@ -2250,6 +2250,19 @@ function bcWorkspacePinFrom(array $request, bool $required = true): string
     return $pin;
 }
 
+function bcOwnerTwoFactorEnabled(PDO $pdo): bool
+{
+    try {
+        $stmt = $pdo->query('SELECT 1 FROM billcraft_owner_2fa WHERE account_id = 1 LIMIT 1');
+        return $stmt !== false && $stmt->fetchColumn() !== false;
+    } catch (PDOException $e) {
+        if (($e->errorInfo[1] ?? 0) === 1146 || $e->getCode() === '42S02') {
+            return false;
+        }
+        throw $e;
+    }
+}
+
 function bcListWorkspaceUsers(PDO $pdo, string $database): array
 {
     createAccountSchema($pdo);
@@ -2298,6 +2311,7 @@ function bcListWorkspaceUsers(PDO $pdo, string $database): array
     return [
         'database' => $database,
         'ownerExists' => $ownerExists,
+        'ownerTwoFactorEnabled' => $ownerExists ? bcOwnerTwoFactorEnabled($pdo) : false,
         'users' => $users,
     ];
 }
@@ -3714,8 +3728,11 @@ function bcHostSessionInfo(bool $withDefaultDbInfo = false, ?array $verifiedAcco
                 $row = false;
             }
             $_SESSION['billcraft_mysql_database']=$database;
-            $info['defaultDatabaseInfo']=['database'=>$database,'accountExists'=>is_array($row),
-                'financialYear'=>$row['financial_year']??null,'authenticated'=>accountAuthenticatedFor($database)];
+            $ownerExists = is_array($row);
+            $dbAuthenticated = accountAuthenticatedFor($database);
+            $info['defaultDatabaseInfo']=['database'=>$database,'accountExists'=>$ownerExists,
+                'ownerTwoFactorEnabled'=>($ownerExists && !$dbAuthenticated) ? bcOwnerTwoFactorEnabled($pdo) : false,
+                'financialYear'=>$row['financial_year']??null,'authenticated'=>$dbAuthenticated];
             // Reuse this connection only for an active owner on the verified account's linked host.
             // Client roles still pass through connect_database for fresh access checks.
             if ($thin && $verifiedAccount && $routes && !empty($row['financial_year'])
@@ -13914,7 +13931,7 @@ function bcActionRequiresCsrf(string $action, array $request): bool
 {
     if(in_array($action,['human_verify','human_check','export_backup','export_sqlite_backup'],true))return true;
     if (in_array($action, ['session_init', 'portal_status', 'workspace_users'], true)) return false;
-    if (in_array($action, ['captcha_challenge', 'connect', 'account_login', 'ai_settings_get','ai_settings_save','ai_model_sync','ai_bootstrap_trained','ai_bootstrap_progress','ai_chat','ai_action_preview','ai_action_commit','mcp_enter_db','mcp_discover','mcp_call','mcp_batch'], true)) return true;
+    if (in_array($action, ['captcha_challenge', 'connect', 'account_login', 'owner_reset_pin_2fa', 'ai_settings_get','ai_settings_save','ai_model_sync','ai_bootstrap_trained','ai_bootstrap_progress','ai_chat','ai_action_preview','ai_action_commit','mcp_enter_db','mcp_discover','mcp_call','mcp_batch'], true)) return true;
     $mutating = [
         'system_health','account_profile_photo_save',
         'account_create','account_logout','resume_remembered_account','connect_database','create_database','prepare_new_database','delete_database','create_fy','close_accounting_month','switch_previous_period',
@@ -16315,11 +16332,13 @@ function bcBuildThinBootstrapPayload(PDO $pdo, string $database, string $financi
                 respond(401, ['ok' => false, 'error' => 'The login session was not retained by the browser. Check that index.html and api.php are on the same site and that cookies are enabled, then sign in again.']);
             }
             $account = $pdo->query('SELECT financial_year FROM billcraft_account WHERE id = 1')->fetch();
+            $ownerExists = is_array($account);
             respond(200, [
                 'ok' => true,
                 'database' => $database,
-                'accountExists' => is_array($account),
-                'financialYear' => is_array($account) && is_string($account['financial_year'])
+                'accountExists' => $ownerExists,
+                'ownerTwoFactorEnabled' => $ownerExists ? bcOwnerTwoFactorEnabled($pdo) : false,
+                'financialYear' => $ownerExists && is_string($account['financial_year'])
                     ? $account['financial_year']
                     : null,
                 'authenticated' => false,
@@ -16470,6 +16489,180 @@ function bcBuildThinBootstrapPayload(PDO $pdo, string $database, string $financi
         $directory = bcListWorkspaceUsers($pdo, $database);
         header('Cache-Control: no-store');
         respond(200, array_merge(['ok' => true], $directory));
+    }
+
+    if ($action === 'owner_reset_pin_2fa') {
+        header('Cache-Control: no-store');
+        require_once __DIR__ . '/PortalTwoFactor.php';
+        $sessionDatabase = (string)($_SESSION['billcraft_mysql_database'] ?? '');
+        $requestedDatabase = array_key_exists('database', $request) ? databaseNameFrom($request) : '';
+        $loginRoutes = bcBookRoutes($config);
+        if ($loginRoutes && ($sessionDatabase === '' || in_array($sessionDatabase, $loginRoutes, true))
+            && ($requestedDatabase === '' || in_array($requestedDatabase, $loginRoutes, true))) {
+            $sessionDatabase = $requestedDatabase = reset($loginRoutes);
+        }
+        if ($sessionDatabase !== '' && $requestedDatabase !== '' && $sessionDatabase !== $requestedDatabase) {
+            respond(409, ['ok' => false, 'error' => 'Your linked database changed. Reopen the workspace.']);
+        }
+        $database = $sessionDatabase !== '' ? $sessionDatabase : $requestedDatabase;
+        if ($database === '') {
+            respond(401, ['ok' => false, 'error' => 'Link the database in your host settings before changing the Owner PIN.']);
+        }
+        if (!bcLinkedWorkspace($database)) {
+            respond(403, ['ok' => false, 'error' => 'Database not linked to this workspace.']);
+        }
+        if (($_SESSION['billcraft_account_user_type'] ?? '') === 'client' && !empty($_SESSION['billcraft_account_authenticated'])) {
+            respond(403, ['ok' => false, 'error' => 'Only the workspace owner can reset the Owner PIN.']);
+        }
+
+        $step = (string)($request['step'] ?? 'verify');
+        if (!in_array($step, ['verify', 'commit'], true)) {
+            respond(400, ['ok' => false, 'error' => 'Invalid PIN reset step.']);
+        }
+        $pdo = databaseConnection($database, $config);
+        createAccountSchema($pdo);
+
+        if ($step === 'verify') {
+            $factorCode = trim((string)($request['factorCode'] ?? ''));
+            if ($factorCode === '') {
+                respond(400, ['ok' => false, 'error' => 'Enter your 6-digit Authenticator code or an unused backup code.']);
+            }
+            $account = $pdo->query('SELECT id, account_status FROM billcraft_account WHERE id = 1 LIMIT 1')->fetch(PDO::FETCH_ASSOC);
+            if (!$account || ($account['account_status'] ?? 'active') !== 'active') {
+                respond(403, ['ok' => false, 'error' => 'Owner account is not available.']);
+            }
+            if (!bcOwnerTwoFactorEnabled($pdo)) {
+                respond(403, ['ok' => false, 'error' => 'Owner 2FA is not enabled. Enable 2FA from Settings first.']);
+            }
+            $decryptFailed = false;
+            $usedRecovery = false;
+            $factorMissing = false;
+            $context = 'owner-totp-' . $database . ':1';
+            $throttle = bcThrottleAccountAttempt($pdo, 'ws_owner_pin_reset:1', static function () use ($pdo, $factorCode, $context, &$decryptFailed, &$usedRecovery, &$factorMissing): bool {
+                $factor = $pdo->query('SELECT * FROM billcraft_owner_2fa WHERE account_id = 1 FOR UPDATE')->fetch(PDO::FETCH_ASSOC);
+                if (!$factor) {
+                    $factorMissing = true;
+                    return false;
+                }
+                $hashes = json_decode((string)$factor['recovery'], true, 32, JSON_THROW_ON_ERROR);
+                if (!is_array($hashes)) $hashes = [];
+                $lastStep = (int)$factor['last_step'];
+                if (PortalTwoFactor::consume($hashes, $factorCode)) {
+                    $usedRecovery = true;
+                } else {
+                    try {
+                        $master = bcPortalPqMasterSecret(bcPortalDbConfig());
+                        $secret = bcPqOpen((string)$factor['secret_enc'], $master, $context, 'pq2.');
+                    } catch (RuntimeException $e) {
+                        $decryptFailed = true;
+                        return false;
+                    }
+                    $nextStep = PortalTwoFactor::step($secret, $factorCode, $lastStep, time());
+                    if ($nextStep === null) {
+                        return false;
+                    }
+                    $lastStep = $nextStep;
+                }
+                $upd = $pdo->prepare('UPDATE billcraft_owner_2fa SET last_step = ?, recovery = ? WHERE account_id = 1');
+                $upd->execute([$lastStep, json_encode($hashes, JSON_THROW_ON_ERROR)]);
+                return true;
+            });
+            if ($factorMissing) {
+                respond(403, ['ok' => false, 'error' => 'Owner 2FA is not enabled. Enable 2FA from Settings first.']);
+            }
+            if ($throttle['retryAfter'] > 0) {
+                header('Retry-After: ' . $throttle['retryAfter']);
+                respond(429, [
+                    'ok' => false,
+                    'retryAfter' => $throttle['retryAfter'],
+                    'error' => 'Too many invalid 2FA attempts. Locked for ' . ($throttle['lockLabel'] ?? '2 minutes') . '. Wait before trying again.',
+                ]);
+            }
+            if (!$throttle['valid']) {
+                HumanAccess::failed($_SESSION, 'login', time());
+                if ($decryptFailed) {
+                    respond(403, ['ok' => false, 'error' => '2FA secret could not be decrypted because server credentials or key changed. Use an unused backup recovery code instead.']);
+                }
+                $rem = (int)($throttle['remaining'] ?? 0);
+                $nextLabel = (string)($throttle['nextLockLabel'] ?? '2 minutes');
+                respond(403, [
+                    'ok' => false,
+                    'remaining' => $rem,
+                    'error' => "Invalid 6-digit Authenticator code or unused backup code. {$rem} attempt(s) left before {$nextLabel} lock.",
+                ]);
+            }
+            if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+            $resetToken = bin2hex(random_bytes(24));
+            $_SESSION['owner_pin_reset_token'] = [$resetToken, $database, time() + 300];
+            session_write_close();
+            respond(200, [
+                'ok' => true,
+                'verified' => true,
+                'usedRecovery' => $usedRecovery,
+                'resetToken' => $resetToken,
+            ]);
+        }
+
+        // step === 'commit'
+        $resetToken = $request['resetToken'] ?? '';
+        $stored = $_SESSION['owner_pin_reset_token'] ?? null;
+        if (!is_array($stored) || !is_string($resetToken) || $resetToken === ''
+            || (int)($stored[2] ?? 0) < time()
+            || (string)($stored[1] ?? '') !== $database
+            || !hash_equals((string)($stored[0] ?? ''), $resetToken)) {
+            if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+            unset($_SESSION['owner_pin_reset_token']);
+            session_write_close();
+            respond(403, ['ok' => false, 'error' => '2FA verification expired. Please verify your 2FA code again.']);
+        }
+        $newPin = bcWorkspacePinFrom(['pin' => $request['newPin'] ?? ''], true);
+        $confirmPin = bcWorkspacePinFrom(['pin' => $request['confirmPin'] ?? ''], true);
+        if (!hash_equals($newPin, $confirmPin)) {
+            respond(400, ['ok' => false, 'error' => 'New PIN and confirmation PIN do not match.']);
+        }
+        $pdo->beginTransaction();
+        try {
+            $ownerRow = $pdo->query('SELECT id, account_status FROM billcraft_account WHERE id = 1 FOR UPDATE')->fetch(PDO::FETCH_ASSOC);
+            if (!$ownerRow || ($ownerRow['account_status'] ?? 'active') !== 'active') {
+                $pdo->rollBack();
+                respond(403, ['ok' => false, 'error' => 'Owner account is not available.']);
+            }
+            if (!bcOwnerTwoFactorEnabled($pdo)) {
+                $pdo->rollBack();
+                respond(403, ['ok' => false, 'error' => 'Owner 2FA is not enabled. Enable 2FA from Settings first.']);
+            }
+            $newPinHash = bcHashPasswordPq($newPin);
+            $pdo->prepare('UPDATE billcraft_account SET password_hash = ?, pin_hash = ? WHERE id = 1')
+                ->execute([$newPinHash, $newPinHash]);
+            $ownerLoginAttemptKey = hash('sha256', "ws_owner:1\0" . ($_SERVER['REMOTE_ADDR'] ?? ''), true);
+            $pdo->prepare('DELETE FROM billcraft_login_attempts WHERE login_key = ?')
+                ->execute([$ownerLoginAttemptKey]);
+            $pdo->commit();
+        } catch (Throwable $e) {
+            if ($pdo->inTransaction()) $pdo->rollBack();
+            throw $e;
+        }
+        if (session_status() !== PHP_SESSION_ACTIVE) session_start();
+        unset(
+            $_SESSION['owner_pin_reset_token'],
+            $_SESSION['owner_factor_login'],
+            $_SESSION['billcraft_account_authenticated'],
+            $_SESSION['billcraft_account_database'],
+            $_SESSION['billcraft_account_email'],
+            $_SESSION['billcraft_account_role'],
+            $_SESSION['billcraft_account_user_type'],
+            $_SESSION['billcraft_account_workspace_role'],
+            $_SESSION['billcraft_account_display_name'],
+            $_SESSION['billcraft_account_client_id'],
+            $_SESSION['bc_remember_token_hash'],
+            $_SESSION['bc_remember_password_hash']
+        );
+        try { bcForgetWorkspaceLogin(); } catch (Throwable $ignored) {}
+        session_write_close();
+        respond(200, [
+            'ok' => true,
+            'message' => 'Owner PIN updated successfully. Please sign in with your new 6-digit PIN.',
+        ]);
     }
 
     if ($action === 'account_create' || $action === 'account_login') {

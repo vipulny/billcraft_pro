@@ -57,7 +57,7 @@
   <link rel="apple-touch-icon" href="bill/logo.png">
   <link rel="preload" href="bill/billcraft.css?v=119" as="style">
   <link rel="preload" href="bill/billcraft-micro-ai.js?v=59" as="script">
-  <link rel="preload" href="bill/billcraft.js?v=298" as="script">
+  <link rel="preload" href="bill/billcraft.js?v=299" as="script">
   <link rel="stylesheet" href="bill/loading.css?v=2">
   <link id="billcraft-unified-styles" rel="stylesheet" href="bill/billcraft.css?v=119">
   <link rel="manifest" href="bill/manifest.webmanifest" id="billcraft-offline-manifest">
@@ -288,6 +288,12 @@
           <button id="mysqlAccountSubmit" class="btn primary" type="submit"><span class="connection-spinner hidden"
               aria-hidden="true"></span><span id="mysqlAccountSubmitLabel">Enter Workspace</span></button>
         </div>
+
+        <div class="field full hidden" id="wsOwnerChangePinWrap" style="text-align:center;margin-top:2px">
+          <button type="button" id="wsOwnerChangePinBtn" class="btn sm"
+            style="background:transparent;border-color:transparent;color:var(--primary,#0d6b62);font-weight:700;text-decoration:underline;text-underline-offset:3px"
+            onclick="openOwnerChangePinModal()">Change Owner PIN (2FA)</button>
+        </div>
       </form>
     </div>
   </div>
@@ -323,7 +329,7 @@
   <script defer src="bill/billcraft-micro-ai.js?v=59"></script>
 
   <script defer src="bill/human-access.js?v=7"></script>
-  <script id="workspaceScript" defer src="bill/billcraft.js?v=298"></script>
+  <script id="workspaceScript" defer src="bill/billcraft.js?v=299"></script>
   <script defer src="bill/billcraft-charts.js?v=69"></script>
   <script defer src="bill/billcraft-tax.js?v=50"></script>
   <script defer src="bill/qrcode-local.js?v=27"></script>

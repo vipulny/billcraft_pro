@@ -3,7 +3,7 @@
 /* BillCraft Pro offline app shell. Accounting data always comes from MySQL. */
 const BASE = new URL(self.registration.scope);
 const CACHE_PREFIX = 'billcraft-app-shell-' + encodeURIComponent(BASE.pathname) + '-';
-const CACHE_NAME = CACHE_PREFIX + 'v366';
+const CACHE_NAME = CACHE_PREFIX + 'v367';
 const SW_VERSION_TAG = (() => {
   const m = /-?(v[A-Za-z0-9._-]+)$/i.exec(CACHE_NAME.slice(CACHE_PREFIX.length));
   return m ? m[1] : CACHE_NAME.slice(CACHE_PREFIX.length);
@@ -33,7 +33,7 @@ const SHELL_ASSETS = [
   'billcraft-micro-worker.js?v=10',
   'screen-privacy.js?v=3',
   'human-access.js?v=7',
-  'billcraft.js?v=298',
+  'billcraft.js?v=299',
   'mobile-records.css?v=10',
   'mobile-pages.css?v=2',
   'mobile-records.js?v=9',
