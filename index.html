@@ -2105,6 +2105,7 @@
   <footer id="footer" style="display:flex;justify-content:center;gap:20px;padding:18px;flex-wrap:wrap">
     <span>© <span id="footerYear">2026</span> BillCraft Pro</span>
     <a href="bill/contact.html">Support</a>
+    <a href="https://github.com/vipulny/vngpSarver/releases/tag/v1.0.0" target="_blank" rel="noopener noreferrer">Download Windows App</a>
     <a href="https://github.com/vipulny/billcraft_pro" target="_blank" rel="noopener noreferrer">GitHub</a>
   </footer>
 
@@ -3221,15 +3222,16 @@
       setButtonBusy(btn, true);
       setBanner(
         approvalRequest
-          ? 'Submitting your MySQL host for administrator approval. Credentials are not needed yet.'
+          ? 'Checking host trust, connecting, and saving your MySQL host…'
           : 'Testing the approved MySQL host and saving its credentials…',
         'info'
       );
       try {
+        // Send the full connection object once so trusted remote hosts auto-approve,
+        // connect, and create the account in a single step. Untrusted remote hosts
+        // still ignore credentials on the server and remain pending admin approval.
         const res = await portalApi('portal_save_host_connection', {
-          connection: approvalRequest
-            ? { host: conn.host, port: conn.port, ssl: conn.ssl }
-            : conn
+          connection: conn
         });
         $('portalPasswordInput').value = '';
         $('portalSslCaInput').value = '';
