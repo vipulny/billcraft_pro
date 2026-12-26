@@ -4,7 +4,7 @@
     RewriteRule ^w[0-9a-f]{32}$ billcraft_pro.html [L]
     RewriteRule ^launch$ billcraft_pro.html [L]
     RewriteRule ^go[.]php$ index.html [L]
-    RewriteRule ^(?:bill/training|tools|tests|BillCraft-AI-(?:Backup|Keys)[^/]*)(?:/|$) - [F]
+    RewriteRule ^(?:bill/training|tools|tests|docker|BillCraft-AI-(?:Backup|Keys)[^/]*)(?:/|$) - [F]
     RewriteRule ^bill/(?:account_db_config|portal_storage|DefenceStore|SecurityGuardian|LiveMind)\.php\.?$ - [F]
     RewriteRule \.php\.+$ - [F]
     RewriteRule ^$ index.html [L]
@@ -13,8 +13,8 @@
     RewriteRule ^.*/\. - [F]
     RewriteRule ^(?:vendor|node_modules)(?:/|$) - [F]
     RewriteRule ^.*/(?:vendor|node_modules)(?:/|$) - [F]
-    RewriteRule ^(?:composer\.(?:json|lock)|phpunit\.xml(?:\.dist)?)$ - [F]
-    RewriteRule \.(?:pem|key|crt|csr|pfx|p12|sql|sqlite|sqlite3|db|env|example|md|lock|yml|yaml|jsx|log|bak|old|orig|save|swp|swo|tmp|dist|sh|ini|phps|phtml|inc|phar|bcai|bclearn)$ - [F]
+    RewriteRule ^(?:composer\.(?:json|lock)|phpunit\.xml(?:\.dist)?|Dockerfile(?:\.[^/]*)?|Containerfile(?:\.[^/]*)?|nginx\.conf(?:\.example)?)$ - [F]
+    RewriteRule \.(?:pem|key|crt|csr|pfx|p12|sql|sqlite|sqlite3|db|env|example|md|lock|yml|yaml|jsx|log|bak|old|orig|save|swp|swo|tmp|dist|sh|ini|conf|phps|phtml|inc|phar|bcai|bclearn)$ - [F]
 </IfModule>
 
 # Fast page load: GZIP compress text/code assets (shrinks ~1.9MB JS/CSS by ~75-80%)
