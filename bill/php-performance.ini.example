@@ -1,6 +1,6 @@
 ; BillCraft Pro - PHP OPcache & APCu Performance Configuration Template
 ; Copy the needed directives into your server's php.ini (or PHP-FPM pool / host PHP settings panel).
-; IMPORTANT: Do NOT put php_value / php_flag directives in .htaccess on Wasmer or PHP-FPM hosts
+; IMPORTANT: Do NOT put php_value / php_flag directives in .htaccess on PHP-FPM or CGI hosts
 ; (that triggers HTTP 500 "Htaccess evaluation failed").
 ; This .example file is blocked from HTTP download by the root .htaccess rule.
 
